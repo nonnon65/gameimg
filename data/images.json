@@ -1,7 +1,73 @@
 {
-  "lastUpdated": "2026-12-01T14:38:30Z",
+  "lastUpdated": "2026-12-02T20:23:58Z",
   "_note": "이 파일은 scripts/update_data.py 가 자동으로 갱신합니다. 직접 수정하지 마세요.",
   "images": [
+    {
+      "id": "zzz-1661-icon",
+      "game": "zzz",
+      "gameName": "젠레스 존 제로",
+      "category": "character",
+      "characterName": "Robin",
+      "name": "Robin",
+      "date": "2026-12-02",
+      "thumbnail": "https://enka.network/ui/zzz/IconRoleCircle1661.png",
+      "original": "https://enka.network/ui/zzz/IconRole1661.png"
+    },
+    {
+      "id": "zzz-1661-circle",
+      "game": "zzz",
+      "gameName": "젠레스 존 제로",
+      "category": "illustration",
+      "characterName": "Robin",
+      "name": "Robin 원형 아이콘",
+      "date": "2026-12-02",
+      "thumbnail": "https://enka.network/ui/zzz/IconRoleCircle1661.png",
+      "original": "https://enka.network/ui/zzz/IconRoleCircle1661.png"
+    },
+    {
+      "id": "zzz-1651-icon",
+      "game": "zzz",
+      "gameName": "젠레스 존 제로",
+      "category": "character",
+      "characterName": "Kafka",
+      "name": "Kafka",
+      "date": "2026-12-02",
+      "thumbnail": "https://enka.network/ui/zzz/IconRoleCircle1651.png",
+      "original": "https://enka.network/ui/zzz/IconRole1651.png"
+    },
+    {
+      "id": "zzz-1651-circle",
+      "game": "zzz",
+      "gameName": "젠레스 존 제로",
+      "category": "illustration",
+      "characterName": "Kafka",
+      "name": "Kafka 원형 아이콘",
+      "date": "2026-12-02",
+      "thumbnail": "https://enka.network/ui/zzz/IconRoleCircle1651.png",
+      "original": "https://enka.network/ui/zzz/IconRoleCircle1651.png"
+    },
+    {
+      "id": "zzz-1601-icon",
+      "game": "zzz",
+      "gameName": "젠레스 존 제로",
+      "category": "character",
+      "characterName": "Sunbringer",
+      "name": "Sunbringer",
+      "date": "2026-12-02",
+      "thumbnail": "https://enka.network/ui/zzz/IconRoleCircle1601.png",
+      "original": "https://enka.network/ui/zzz/IconRole1601.png"
+    },
+    {
+      "id": "zzz-1601-circle",
+      "game": "zzz",
+      "gameName": "젠레스 존 제로",
+      "category": "illustration",
+      "characterName": "Sunbringer",
+      "name": "Sunbringer 원형 아이콘",
+      "date": "2026-12-02",
+      "thumbnail": "https://enka.network/ui/zzz/IconRoleCircle1601.png",
+      "original": "https://enka.network/ui/zzz/IconRoleCircle1601.png"
+    },
     {
       "id": "hsr-1511-preview",
       "game": "starrail",
