@@ -1,7 +1,51 @@
 {
-  "lastUpdated": "2026-12-24T05:06:06Z",
+  "lastUpdated": "2026-12-25T04:53:18Z",
   "_note": "이 파일은 scripts/update_data.py 가 자동으로 갱신합니다. 직접 수정하지 마세요.",
   "images": [
+    {
+      "id": "gi-danica-side",
+      "game": "genshin",
+      "gameName": "원신",
+      "category": "illustration",
+      "characterName": "Danica",
+      "name": "Danica 사이드",
+      "date": "2026-12-25",
+      "thumbnail": "https://raw.githubusercontent.com/frzyc/genshin-optimizer/master/libs/gi/assets/src/gen/chars/Danica/UI_AvatarIcon_Danica.png",
+      "original": "https://raw.githubusercontent.com/frzyc/genshin-optimizer/master/libs/gi/assets/src/gen/chars/Danica/UI_AvatarIcon_Side_Danica.png"
+    },
+    {
+      "id": "gi-danica-icon",
+      "game": "genshin",
+      "gameName": "원신",
+      "category": "character",
+      "characterName": "Danica",
+      "name": "Danica",
+      "date": "2026-12-25",
+      "thumbnail": "https://raw.githubusercontent.com/frzyc/genshin-optimizer/master/libs/gi/assets/src/gen/chars/Danica/UI_AvatarIcon_Danica.png",
+      "original": "https://raw.githubusercontent.com/frzyc/genshin-optimizer/master/libs/gi/assets/src/gen/chars/Danica/UI_AvatarIcon_Danica.png"
+    },
+    {
+      "id": "gi-anastasya-side",
+      "game": "genshin",
+      "gameName": "원신",
+      "category": "illustration",
+      "characterName": "Anastasya",
+      "name": "Anastasya 사이드",
+      "date": "2026-12-25",
+      "thumbnail": "https://raw.githubusercontent.com/frzyc/genshin-optimizer/master/libs/gi/assets/src/gen/chars/Anastasya/UI_AvatarIcon_Anastasya.png",
+      "original": "https://raw.githubusercontent.com/frzyc/genshin-optimizer/master/libs/gi/assets/src/gen/chars/Anastasya/UI_AvatarIcon_Side_Anastasya.png"
+    },
+    {
+      "id": "gi-anastasya-icon",
+      "game": "genshin",
+      "gameName": "원신",
+      "category": "character",
+      "characterName": "Anastasya",
+      "name": "Anastasya",
+      "date": "2026-12-25",
+      "thumbnail": "https://raw.githubusercontent.com/frzyc/genshin-optimizer/master/libs/gi/assets/src/gen/chars/Anastasya/UI_AvatarIcon_Anastasya.png",
+      "original": "https://raw.githubusercontent.com/frzyc/genshin-optimizer/master/libs/gi/assets/src/gen/chars/Anastasya/UI_AvatarIcon_Anastasya.png"
+    },
     {
       "id": "zzz-1661-icon",
       "game": "zzz",
