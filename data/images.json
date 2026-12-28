@@ -1,7 +1,73 @@
 {
-  "lastUpdated": "2026-12-27T04:38:07Z",
+  "lastUpdated": "2026-12-28T05:00:13Z",
   "_note": "이 파일은 scripts/update_data.py 가 자동으로 갱신합니다. 직접 수정하지 마세요.",
   "images": [
+    {
+      "id": "hsr-1515-preview",
+      "game": "starrail",
+      "gameName": "붕괴: 스타레일",
+      "category": "illustration",
+      "characterName": "Astra Yao",
+      "name": "Astra Yao 프리뷰",
+      "date": "2026-12-28",
+      "thumbnail": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1515.png",
+      "original": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_preview/1515.png"
+    },
+    {
+      "id": "hsr-1515-portrait",
+      "game": "starrail",
+      "gameName": "붕괴: 스타레일",
+      "category": "skin",
+      "characterName": "Astra Yao",
+      "name": "Astra Yao 포트레이트",
+      "date": "2026-12-28",
+      "thumbnail": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1515.png",
+      "original": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1515.png"
+    },
+    {
+      "id": "hsr-1515-icon",
+      "game": "starrail",
+      "gameName": "붕괴: 스타레일",
+      "category": "character",
+      "characterName": "Astra Yao",
+      "name": "Astra Yao",
+      "date": "2026-12-28",
+      "thumbnail": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1515.png",
+      "original": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1515.png"
+    },
+    {
+      "id": "hsr-1514-preview",
+      "game": "starrail",
+      "gameName": "붕괴: 스타레일",
+      "category": "illustration",
+      "characterName": "Ellen",
+      "name": "Ellen 프리뷰",
+      "date": "2026-12-28",
+      "thumbnail": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1514.png",
+      "original": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_preview/1514.png"
+    },
+    {
+      "id": "hsr-1514-portrait",
+      "game": "starrail",
+      "gameName": "붕괴: 스타레일",
+      "category": "skin",
+      "characterName": "Ellen",
+      "name": "Ellen 포트레이트",
+      "date": "2026-12-28",
+      "thumbnail": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1514.png",
+      "original": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/image/character_portrait/1514.png"
+    },
+    {
+      "id": "hsr-1514-icon",
+      "game": "starrail",
+      "gameName": "붕괴: 스타레일",
+      "category": "character",
+      "characterName": "Ellen",
+      "name": "Ellen",
+      "date": "2026-12-28",
+      "thumbnail": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1514.png",
+      "original": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1514.png"
+    },
     {
       "id": "gi-danica-side",
       "game": "genshin",
